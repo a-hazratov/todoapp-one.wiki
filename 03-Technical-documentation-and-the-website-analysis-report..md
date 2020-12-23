@@ -1,4 +1,7 @@
-     In this section, you can get detailed technical information on the todoapp-one and the performace report of this app along with one of the competitor's web apps. Follow the links below.
+*      In this section, you can get detailed technical information on the todoapp-one and
+       the performance report of this app along with one of the competitor's web apps. 
+       
+       Follow the links below.
 
 [View detailed technical documentation](https://a-hazratov.github.io/documentation-todo-app/.)
 
