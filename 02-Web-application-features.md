@@ -1,5 +1,5 @@
 
-
+**After opening the web application follow the steps below to get to know the features of this application.**
 
 ![App1](https://user-images.githubusercontent.com/61400235/103014822-5f2c5680-457a-11eb-8295-68e6a34a4ccb.JPG)
 
