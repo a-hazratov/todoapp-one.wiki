@@ -5,6 +5,8 @@
       the local storage of their devices. These items can be manipulated
       through the buttons and other features provided. 
 
-    To start using it, follow this link: [open the app here](https://a-hazratov.github.io/todoapp-one/).
-     And it is ready to be used.
-[the app](https://a-hazratov.github.io/todoapp-one/)
+    To start using it, follow this link: 
+     
+[Open the app here](https://a-hazratov.github.io/todoapp-one/)
+
+  And it is ready to be used. 
