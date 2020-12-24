@@ -24,6 +24,12 @@ Jasmine is an open-source testing framework for Javascript that enables us to us
 that the code does what it is supposed to do.  
 A large number of test suites were created in order to test the functionality of the key features of the app. 
 
+In order to run the tests, the Jasmine node package needs to be installed.
+Follow the link to learn more about the installation process:
+[Using Jasmine with node ](https://jasmine.github.io/setup/nodejs.html)
+
+
+
  
 
  
