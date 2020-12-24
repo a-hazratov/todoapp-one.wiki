@@ -5,5 +5,5 @@
       the local storage of their devices. These items can be manipulated
       through the buttons and other features provided. 
 
-    To start using it, follow this link: (https://github.com/a-hazratov/todoapp-one) 
+    To start using it, follow this link: [open the app here](https://a-hazratov.github.io/todoapp-one/)
     in the browser on your device. And it is ready to be used.
