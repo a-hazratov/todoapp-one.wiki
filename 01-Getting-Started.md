@@ -7,3 +7,4 @@
 
     To start using it, follow this link: [open the app here](https://a-hazratov.github.io/todoapp-one/).
      And it is ready to be used.
+[the app](https://a-hazratov.github.io/todoapp-one/)
