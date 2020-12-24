@@ -4,3 +4,6 @@
       This app allows users to enter items to be done and save them in 
       the local storage of their devices. These items can be manipulated
       through the buttons and other features provided. 
+
+    To start using it, go to https://github.com/a-hazratov/todoapp-one and open it
+    in the browser on your device. And it is ready to be used.
